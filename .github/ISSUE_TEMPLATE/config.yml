@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download AI Chat by API: Local & Voice on the Apple App Store
+    url: https://apps.apple.com/app/apple-store/id6739469873?pt=126592959&ct=github_ai-chat-by-api-ios&mt=8
+    about: Try the latest release on iPhone or iPad first!
+  - name: Ask a Question or Join Community Discussions
+    url: https://github.com/ingoampt/ai-chat-by-api-ios/discussions
+    about: Share general thoughts, workflows, or questions with other users.
